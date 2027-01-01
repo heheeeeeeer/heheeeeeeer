@@ -22,7 +22,7 @@
 <br>
 <div align="left">
   <!-- DATE_START -->
-  <kbd>2026-12-31</kbd>
+  <kbd>2027-01-01</kbd>
   <!-- DATE_END -->
 </div>
 
